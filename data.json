@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:03:19.023480+00:00",
+  "updated_at": "2026-12-01T20:51:17.219925+00:00",
   "criteria": {
     "min_price_yen": null,
     "max_price_yen": 40000000,
@@ -90,6 +90,34 @@
     "レンズ R-ENs（板橋区）: Client error '404 Not Found' for url 'https://www.r-ens.jp/area_m/areabkn13119/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   ],
   "items": [
+    {
+      "id": "74c41a77f6a4bb133d5bb608",
+      "first_seen": "2026-12-01T20:50:13.174854+00:00",
+      "last_seen": "2026-12-01T20:50:13.174854+00:00",
+      "active": true,
+      "listing": {
+        "source": "Yahoo!不動産",
+        "title": "クリオ南多摩 PR",
+        "url": "https://realestate.yahoo.co.jp/used/mansion/detail_corp/b0024676316/",
+        "raw_text": "クリオ南多摩 PR 価格 3,980万円 交通 南武線 「南多摩」駅 徒歩8分 他 所在地 東京都稲城市大丸 築年数 2010年3月（築17年） 総戸数 43 建物階 地上7階建 管理費等 10,980円/月 間取り/ 専有面積 3LDK/63.49m 2 成約でもらえる 0078-6014-51416 資料をもらう 無料 不動産会社おすすめポイント 藤和ハウス インターネットお問い合わせセンター ブロンズ推奨店",
+        "price_yen": 39800000,
+        "area_m2": 63.49,
+        "walk_minutes": 8,
+        "layout": "3LDK",
+        "building_age_years": 17,
+        "build_year": 2010,
+        "category": "mansion",
+        "has_elevator": null,
+        "price_per_m2": 626870
+      },
+      "price_history": [
+        {
+          "at": "2026-12-01T20:50:13.174854+00:00",
+          "price_yen": 39800000
+        }
+      ],
+      "current_match": true
+    },
     {
       "id": "edfc6ad4c53363d2343913e0",
       "first_seen": "2026-09-25T01:29:51.642570+00:00",
