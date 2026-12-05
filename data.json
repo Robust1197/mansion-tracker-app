@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:31:46.708933+00:00",
+  "updated_at": "2026-12-05T18:56:10.646946+00:00",
   "criteria": {
     "min_price_yen": null,
     "max_price_yen": 40000000,
@@ -87,6 +87,7 @@
     "prefecture": "東京都"
   },
   "failures": [
+    "SUUMO: Server error '503 Service Temporarily Unavailable' for url 'https://suumo.jp/ms/chuko/tokyo/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
     "レンズ R-ENs（板橋区）: Client error '404 Not Found' for url 'https://www.r-ens.jp/area_m/areabkn13119/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   ],
   "items": [
