@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:49:17.457860+00:00",
+  "updated_at": "2026-12-10T08:13:39.540997+00:00",
   "criteria": {
     "min_price_yen": null,
     "max_price_yen": 40000000,
@@ -87,10 +87,37 @@
     "prefecture": "東京都"
   },
   "failures": [
-    "三井のリハウス: Server error '503 Service Temporarily Unavailable' for url 'https://www.rehouse.co.jp/buy/mansion/prefecture-list/13/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
     "レンズ R-ENs（板橋区）: Client error '404 Not Found' for url 'https://www.r-ens.jp/area_m/areabkn13119/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   ],
   "items": [
+    {
+      "id": "5b4802c8aeadece069b6ba4a",
+      "first_seen": "2026-12-10T08:12:36.193016+00:00",
+      "last_seen": "2026-12-10T08:12:36.193016+00:00",
+      "active": true,
+      "listing": {
+        "source": "Yahoo!不動産",
+        "title": "Fステージ北野 PR",
+        "url": "https://realestate.yahoo.co.jp/used/mansion/detail_corp/b0025828903/",
+        "raw_text": "Fステージ北野 PR リフォーム 価格 3,699万円 交通 京王線 「北野」駅 徒歩3分 他 所在地 東京都八王子市打越町 築年数 2003年10月（築24年） 総戸数 77 建物階 地上6階建 管理費等 8,030円/月 間取り/ 専有面積 2LDK/62.32m 2 成約でもらえる 0078-6014-51991 資料をもらう 無料 不動産会社おすすめポイント 朝日土地建物　八王子支店　営業3課 ゴールド推奨店 ■京王特急停車駅「北野」駅徒歩3分の利便性！通勤・通学にも便利な住環境 ■小・中学校・保育園など教育施設が充実 ■商業施設「コピオ北野」が近く、毎日のお買い物も快適 ■動物好きな方に嬉しいペット飼育可能 ※バザール会場には、ベビーベッドや キッズスペースをご用意しております。 小さなお子様連れでも、安心してご来場ください！ 資料請求、住宅ローンのご相談などお気軽にお問合せください！ スタッフ25名でお客様がご覧になったことのない情報を多数ご用意しております。 インターネット、チラシなどに掲載できない物件も多数ございます！ ご案内時に他物件もご紹介可能です。 担当営業へご希望をお伝えください！ ■ご案内方法 ご自宅へお迎え・最寄り駅等でお待ち合わせ、弊社へのご来社など、ご相談ください。 ご希望があれば周辺環境、お客様の希望に合わせた物件などもご案内をいたします。 お住まい探しは朝日土地建物（株）八王子店　営業3課にお任せください！",
+        "price_yen": 36990000,
+        "area_m2": 62.32,
+        "walk_minutes": 3,
+        "layout": "2LDK",
+        "building_age_years": 24,
+        "build_year": 2003,
+        "category": "mansion",
+        "has_elevator": null,
+        "price_per_m2": 593549
+      },
+      "price_history": [
+        {
+          "at": "2026-12-10T08:12:36.193016+00:00",
+          "price_yen": 36990000
+        }
+      ],
+      "current_match": true
+    },
     {
       "id": "edfc6ad4c53363d2343913e0",
       "first_seen": "2026-09-25T01:29:51.642570+00:00",
