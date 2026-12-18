@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:04:47.772982+00:00",
+  "updated_at": "2026-12-18T14:55:24.613647+00:00",
   "criteria": {
     "min_price_yen": null,
     "max_price_yen": 40000000,
@@ -90,6 +90,34 @@
     "レンズ R-ENs（板橋区）: Client error '404 Not Found' for url 'https://www.r-ens.jp/area_m/areabkn13119/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   ],
   "items": [
+    {
+      "id": "f2ac0bba6c7bd201b5f11c4c",
+      "first_seen": "2026-12-18T14:54:24.781925+00:00",
+      "last_seen": "2026-12-18T14:54:24.781925+00:00",
+      "active": true,
+      "listing": {
+        "source": "Yahoo!不動産",
+        "title": "Fステージ北野 PR",
+        "url": "https://realestate.yahoo.co.jp/used/mansion/detail_corp/b0025835425/",
+        "raw_text": "Fステージ北野 PR 価格 3,699万円 交通 京王線 「北野」駅 徒歩3分 他 所在地 東京都八王子市打越町 築年数 2003年10月（築24年） 総戸数 77 建物階 地上6階建 管理費等 8,030円/月 間取り/ 専有面積 2LDK/62.32m 2 成約でもらえる 0078-6014-51416 資料をもらう 無料 不動産会社おすすめポイント 藤和ハウス インターネットお問い合わせセンター ブロンズ推奨店",
+        "price_yen": 36990000,
+        "area_m2": 62.32,
+        "walk_minutes": 3,
+        "layout": "2LDK",
+        "building_age_years": 24,
+        "build_year": 2003,
+        "category": "mansion",
+        "has_elevator": null,
+        "price_per_m2": 593549
+      },
+      "price_history": [
+        {
+          "at": "2026-12-18T14:54:24.781925+00:00",
+          "price_yen": 36990000
+        }
+      ],
+      "current_match": true
+    },
     {
       "id": "edfc6ad4c53363d2343913e0",
       "first_seen": "2026-09-25T01:29:51.642570+00:00",
